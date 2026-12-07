@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">JWPUB Reader</string>
+    <string name="tab_bible">Bible</string>
+    <string name="tab_publications">Publications</string>
+    <string name="open_jwpub">Import .jwpub File</string>
+    <string name="import_bible">Import Bible (.jwpub)</string>
+    <string name="empty_library">No publications yet. Tap "Import .jwpub File" to add a .jwpub file from your device.</string>
+    <string name="empty_bible">No Bible imported yet. Tap "Import Bible (.jwpub)" to load a Bible .jwpub file for easy book &amp; chapter navigation.</string>
+    <string name="search_documents">Search chapters or documents...</string>
+    <string name="search_books">Search Bible books...</string>
+    <string name="notes">Notes</string>
+    <string name="bookmark">Bookmark</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="theme">Theme</string>
+    <string name="prev_chapter">&lt; Prev</string>
+    <string name="next_chapter">Next &gt;</string>
+</resources>

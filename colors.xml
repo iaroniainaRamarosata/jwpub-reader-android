@@ -1,0 +1,8 @@
+<resources>
+    <color name="colorPrimary">#3F51B5</color>
+    <color name="colorPrimaryDark">#303F9F</color>
+    <color name="colorAccent">#FF6F00</color>
+    <color name="bgLight">#FAFAFA</color>
+    <color name="textPrimary">#212121</color>
+    <color name="textSecondary">#616161</color>
+</resources>
