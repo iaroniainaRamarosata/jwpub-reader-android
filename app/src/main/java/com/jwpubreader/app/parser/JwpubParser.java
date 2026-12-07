@@ -322,10 +322,7 @@ public class JwpubParser {
         int printable = 0;
         for (byte b : raw) {
             int c = b & 0xFF;
-            if (c >= 32 || c == '
-' || c == '
-' || c == '	') printable++;
-        }
+           if (c >= 32 || c == 10 || c == 13 || c == 9) printable++;
         return raw.length > 0 && (printable * 100 / raw.length) > 85;
     }
 
