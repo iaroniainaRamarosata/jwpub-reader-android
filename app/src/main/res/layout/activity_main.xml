@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F4F4EF">
+
+    <!-- Top Control Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="6dp"
+        android:background="#FFFFFF"
+        android:gravity="center_vertical">
+
+        <Button
+            android:id="@+id/btn_open"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:text="@string/open_file"
+            android:textSize="13sp" />
+
+        <Button
+            android:id="@+id/btn_chapters"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:layout_marginLeft="4dp"
+            android:text="@string/chapters"
+            android:textSize="13sp"
+            android:enabled="false" />
+
+        <TextView
+            android:id="@+id/tv_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginLeft="8dp"
+            android:singleLine="true"
+            android:ellipsize="end"
+            android:text="No file loaded"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#1A202C" />
+    </LinearLayout>
+
+    <!-- Reader Toolbar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="4dp"
+        android:background="#E8E8E0"
+        android:gravity="center_vertical">
+
+        <Button
+            android:id="@+id/btn_prev"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:text="@string/prev"
+            android:textSize="12sp"
+            android:enabled="false" />
+
+        <Button
+            android:id="@+id/btn_next"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:layout_marginLeft="4dp"
+            android:text="@string/next"
+            android:textSize="12sp"
+            android:enabled="false" />
+
+        <TextView
+            android:id="@+id/tv_counter"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text=""
+            android:textSize="12sp"
+            android:textColor="#52606D" />
+
+        <Button
+            android:id="@+id/btn_font_down"
+            android:layout_width="42dp"
+            android:layout_height="36dp"
+            android:text="A-"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btn_font_up"
+            android:layout_width="42dp"
+            android:layout_height="36dp"
+            android:layout_marginLeft="2dp"
+            android:text="A+"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btn_theme"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:layout_marginLeft="4dp"
+            android:text="Light"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- Main Content Area: Chapter List OR WebView Reader -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <WebView
+            android:id="@+id/web_reader"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <ListView
+            android:id="@+id/list_chapters"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#FFFFFF"
+            android:visibility="gone" />
+
+        <ProgressBar
+            android:id="@+id/progress_bar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:visibility="gone" />
+    </FrameLayout>
+
+</LinearLayout>
